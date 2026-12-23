@@ -1,0 +1,12 @@
+server {
+    listen {{ ansible_host }}:{{ nginx_port }};
+
+    root {{ root_dir }};
+    index index.html;
+
+    server_name {{ server_name }};
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

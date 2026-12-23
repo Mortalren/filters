@@ -1,0 +1,4 @@
+---
+root_dir: /var/www/demo-site
+nginx_port: 80
+app_name: "My Web Portal"
